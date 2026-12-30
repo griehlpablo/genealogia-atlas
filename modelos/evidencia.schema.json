@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evidência genealógica",
+  "type": "object",
+  "required": [
+    "pessoa",
+    "evento",
+    "fonte",
+    "confianca",
+    "justificativa"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "pessoa": {
+      "type": "string"
+    },
+    "evento": {
+      "type": "string"
+    },
+    "data_evento": {
+      "type": "string"
+    },
+    "local_original": {
+      "type": "string"
+    },
+    "local_atual": {
+      "type": "string"
+    },
+    "fonte": {
+      "type": "string"
+    },
+    "referencia_arquivistica": {
+      "type": "string"
+    },
+    "pagina_imagem": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "data_consulta": {
+      "type": "string",
+      "format": "date"
+    },
+    "transcricao": {
+      "type": "string"
+    },
+    "interpretacao": {
+      "type": "string"
+    },
+    "confianca": {
+      "enum": [
+        "confirmada",
+        "provavel",
+        "possivel",
+        "conflitante",
+        "descartada"
+      ]
+    },
+    "justificativa": {
+      "type": "string"
+    },
+    "conflitos": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "proximo_passo": {
+      "type": "string"
+    }
+  }
+}
