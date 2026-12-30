@@ -1,0 +1,14 @@
+privado/
+private/
+dados/
+documentos/
+*.db
+*.sqlite*
+*.ged
+*.gedcom
+*.pdf
+*.zip
+.env
+.env.*
+__pycache__/
+*.pyc
